@@ -1,0 +1,6 @@
+{
+  "name": "Well Play",
+  "description": "A premium sports venue booking and player matching platform for Badminton and Cricket, inspired by Playo.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
